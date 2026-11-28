@@ -21,8 +21,8 @@
     "context": ".",
     "dockerfile": "Dockerfile.offline.pinned",
     "mtime_policy": "clamp",
-    "source_date_epoch": 1795161097,
-    "tree_hash": "sha256:376440dd00f28cb45f6536e4a66915c8b9ef23c5401414c954acd0b1b01270cd"
+    "source_date_epoch": 1795849583,
+    "tree_hash": "sha256:2dda471358e4343e32dbea69fec8d6ca024a844fab6530ab3f5e3e88f82ca665"
   },
   "probe": {
     "http_path": "/ready",
@@ -31,8 +31,8 @@
   },
   "schema": "readystack-rebuild-bundle/v0.1",
   "subject": {
-    "config_digest": "sha256:ef8a14f99308130089a3da1656d274046db67369e9bf8ad373dee65c39995a50",
-    "image_manifest_digest": "sha256:610a15ec41ac200474f32fef8a43ca3ca3444f989174cd3bc969401138297523",
-    "name": "docker.io/readystack/loki:v3.7.10-CE-ubuntu24.04-r2"
+    "config_digest": "sha256:d324ff2ebb801d2208767a7960ba0ab93f4c3a081e53502be3af1cea493bc250",
+    "image_manifest_digest": "sha256:be52b98584c57f8dd3e1149e240a2c8743000a2cb4f6aa0791a4f18454e525e6",
+    "name": "docker.io/readystack/loki:v3.7.11-CE-ubuntu24.04-r1"
   }
 }
