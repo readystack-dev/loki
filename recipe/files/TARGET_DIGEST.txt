@@ -1,6 +1,6 @@
-image_manifest_digest=sha256:be52b98584c57f8dd3e1149e240a2c8743000a2cb4f6aa0791a4f18454e525e6
-config_digest=sha256:d324ff2ebb801d2208767a7960ba0ab93f4c3a081e53502be3af1cea493bc250
-tag=readystack/loki:v3.7.11-CE-ubuntu24.04-r1
+image_manifest_digest=sha256:cff337a1d430e6742948ad66e3a82399d83fe9e8773be8e34b775cdd6bbf7b30
+config_digest=sha256:2122d070704910e3510f3841e638c7aa6fc2645ffa8dd898dd8f6c1f72380425
+tag=readystack/loki:v3.7.11-CE-ubuntu24.04-r2
 probe_port=3100
 probe_path=/ready
 probe_timeout=180

@@ -39,7 +39,7 @@
     }
   ],
   "build_method": "source-rebuild-go",
-  "chain_id": 1306,
+  "chain_id": 1342,
   "dep_bumps": [
     {
       "module": "golang.org/x/crypto",
@@ -90,7 +90,7 @@
       "role": "offline_builder"
     },
     {
-      "digest": "sha256:9c7f200c07e3d4a03e7249d2c16bf66a51120fb876aa2242cf31451412543289",
+      "digest": "sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2",
       "ref": "ubuntu:24.04",
       "role": "base"
     }
@@ -118,9 +118,9 @@
     "go_version_required": "1.26.4",
     "ref": "v3.7.11",
     "repo": "https://github.com/grafana/loki",
-    "source_date_epoch": 1795849583,
+    "source_date_epoch": 1796190767,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release v3.7.11-CE-ubuntu24.04-r1 was cut (2026-11-28T07:06:23Z), by scripts/retarget.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 56f8c86a518e, dated 2026-11-27T13:28:54Z (source.commit_epoch).",
+    "source_date_epoch_provenance": "the time release v3.7.11-CE-ubuntu24.04-r2 was cut (2026-12-02T05:52:47Z), by scripts/retarget.py --rev-bump: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 56f8c86a518e, dated 2026-11-27T13:28:54Z (source.commit_epoch).",
     "vendor_build": null
   },
   "version": "v3.7.11"
