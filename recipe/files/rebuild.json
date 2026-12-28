@@ -1,14 +1,14 @@
 {
   "bases": [
     {
-      "digest": "sha256:79ecd0a7157c7a4cf3b281ced8465350591bf54fedab540e75374a003e1fde7e",
-      "layout": "bases/golang_1.26.11-bookworm_dc40a13b6130.oci",
-      "ref": "golang:1.26.11-bookworm@sha256:dc40a13b61304647ed7e5d581d246b86413dfc29d63c6d018310feb93cd98fc0"
+      "digest": "sha256:e3f6547f673c938b5f12db74f18a76c619f4c424cdd2939a56fd8b49d18e169c",
+      "layout": "bases/golang_1.26.12-bookworm_3b99e9aac875.oci",
+      "ref": "golang:1.26.12-bookworm@sha256:3b99e9aac875be108f84977411858dff8155b1ee26f154a4c025139f7b3353ff"
     },
     {
-      "digest": "sha256:b7521181b30c566b297c6b60a0a59124213353c05552c67c76285ffef2866486",
-      "layout": "bases/ubuntu_24.04_261d8cb462e9.oci",
-      "ref": "ubuntu:24.04@sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2"
+      "digest": "sha256:2cdbdced2e493da98397988c0b9d4da21e8d4e4294a9bda51ee17d2df95e246a",
+      "layout": "bases/ubuntu_24.04_71ce974fca84.oci",
+      "ref": "ubuntu:24.04@sha256:71ce974fca8456629225ce15108a7d8907a5a24da3afc1d45936d043dbf0d8eb"
     }
   ],
   "engine": {
@@ -21,8 +21,8 @@
     "context": ".",
     "dockerfile": "Dockerfile.offline.pinned",
     "mtime_policy": "clamp",
-    "source_date_epoch": 1796332957,
-    "tree_hash": "sha256:bd4e53c20aa1135c3de976642ed07d691ae6a7d2bb7bf9419d75f2825851c0ba"
+    "source_date_epoch": 1796793835,
+    "tree_hash": "sha256:74bfd5f4ac81304e6b21e9b1b5f2b607e71d7f1edeabe35c9ef26215aa3b3fda"
   },
   "probe": {
     "http_path": "/ready",
@@ -31,8 +31,8 @@
   },
   "schema": "readystack-rebuild-bundle/v0.1",
   "subject": {
-    "config_digest": "sha256:4ca3e82d25943c048373096eab00ee5660d8c3bf7d40c6002f4bf9391d8eeb58",
-    "image_manifest_digest": "sha256:ab1d326bb9c777eeb19eccdcb4df078992a0035250215ebffb5599aefe9420f8",
-    "name": "docker.io/readystack/loki:v3.7.11-CE-ubuntu24.04-r3"
+    "config_digest": "sha256:5ed31d5ebf6ae410c3f02006e7cee00113a15517eb6a4b932fa3f3800a744cd6",
+    "image_manifest_digest": "sha256:5bc8942f3c902da4023aad71b2e73e97acd8bd57d0aaf104097b2659d9a9e8a1",
+    "name": "docker.io/readystack/loki:v3.7.11-CE-ubuntu24.04-r4"
   }
 }

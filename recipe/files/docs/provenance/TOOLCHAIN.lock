@@ -16,9 +16,9 @@
       "reason": "CVE-2026-103111, CVE-2026-86145, CVE-2026-89156, CVE-2026-89157 \u2026: libpcre2-8-0 10.42-4ubuntu2.1 -> 10.42-4ubuntu2.2"
     },
     {
-      "min_version": "2.39-0ubuntu8.12",
+      "min_version": "2.39-0ubuntu8.14",
       "package": "libc6",
-      "reason": "USN-9065-1 (UBUNTU-CVE-2026-84243, high): libc6 2.39-0ubuntu8.9 -> 2.39-0ubuntu8.12, published 2026-11-13, found by the CVE tick of 2026-11-13T11:20Z on v3.7.9-CE-ubuntu24.04-r5"
+      "reason": "CVE-2026-100290, CVE-2026-115819, CVE-2026-121758, CVE-2026-124024 \u2026: libc6 2.39-0ubuntu8.12 -> 2.39-0ubuntu8.14"
     },
     {
       "min_version": "3.0.13-0ubuntu3.18",
@@ -29,6 +29,11 @@
       "min_version": "3.0.13-0ubuntu3.18",
       "package": "openssl",
       "reason": "USN-9466-1: openssl 3.0.13-0ubuntu3.17 -> 3.0.13-0ubuntu3.18"
+    },
+    {
+      "min_version": "1.35+dfsg-3ubuntu0.5",
+      "package": "tar",
+      "reason": "CVE-2026-18477, CVE-2026-18508: tar 1.35+dfsg-3ubuntu0.4 -> 1.35+dfsg-3ubuntu0.5"
     }
   ],
   "binaries_from_component_images": [],
@@ -49,7 +54,7 @@
     }
   ],
   "build_method": "source-rebuild-go",
-  "chain_id": 1430,
+  "chain_id": 1772,
   "dep_bumps": [
     {
       "module": "golang.org/x/crypto",
@@ -58,8 +63,8 @@
     },
     {
       "module": "golang.org/x/net",
-      "to": "v0.62.0",
-      "why": "HTTP/2 + proxy CVEs; precautionary \u2014 finalize against the Scout verdict. Until 2026-11-02 this floor said `latest` and the vendor stage ran `go get golang.org/x/net@latest || true`, which took whatever was newest that day and went on if it failed; it is now the floor v0.62.0, the newest golang.org/x/net on the Go module proxy on 2026-11-02 (published 2026-10-27) and the version the live release (chain 740) was built with (its SBOM)."
+      "to": "v0.64.0",
+      "why": "GO-2026-7051, GO-2026-7052: golang.org/x/net v0.62.0 -> 0.64.0 (was v0.62.0)"
     },
     {
       "module": "github.com/apache/thrift",
@@ -90,17 +95,17 @@
   "expected_residuals": [],
   "images": [
     {
-      "digest": "sha256:dc40a13b61304647ed7e5d581d246b86413dfc29d63c6d018310feb93cd98fc0",
-      "ref": "golang:1.26.11-bookworm",
+      "digest": "sha256:3b99e9aac875be108f84977411858dff8155b1ee26f154a4c025139f7b3353ff",
+      "ref": "golang:1.26.12-bookworm",
       "role": "builder"
     },
     {
-      "digest": "sha256:dc40a13b61304647ed7e5d581d246b86413dfc29d63c6d018310feb93cd98fc0",
-      "ref": "golang:1.26.11-bookworm",
+      "digest": "sha256:3b99e9aac875be108f84977411858dff8155b1ee26f154a4c025139f7b3353ff",
+      "ref": "golang:1.26.12-bookworm",
       "role": "offline_builder"
     },
     {
-      "digest": "sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2",
+      "digest": "sha256:71ce974fca8456629225ce15108a7d8907a5a24da3afc1d45936d043dbf0d8eb",
       "ref": "ubuntu:24.04",
       "role": "base"
     }
@@ -121,16 +126,16 @@
       "GOFLAGS": "-mod=mod",
       "GOTOOLCHAIN": "local"
     },
-    "builder_image": "golang:1.26.11-bookworm",
+    "builder_image": "golang:1.26.12-bookworm",
     "commit": "56f8c86a518e652c21f4d13db10e193b729115d8",
     "commit_epoch": 1795786134,
     "go_module_root": "github.com/grafana/loki/v3",
     "go_version_required": "1.26.4",
     "ref": "v3.7.11",
     "repo": "https://github.com/grafana/loki",
-    "source_date_epoch": 1796332957,
+    "source_date_epoch": 1796793835,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release v3.7.11-CE-ubuntu24.04-r3 was cut (2026-12-03T21:22:37Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 56f8c86a518e, dated 2026-11-27T13:28:54Z (source.commit_epoch).",
+    "source_date_epoch_provenance": "the time release v3.7.11-CE-ubuntu24.04-r4 was cut (2026-12-09T05:23:55Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 56f8c86a518e, dated 2026-11-27T13:28:54Z (source.commit_epoch).",
     "vendor_build": null
   },
   "version": "v3.7.11"
