@@ -2,15 +2,17 @@
 
 **Stable, Open-source Releases, Automated** · [readystack.dev](https://readystack.dev)
 
-[![Docker Hub](https://img.shields.io/badge/Docker%20Hub-readystack%2Floki-2496ED?logo=docker&logoColor=white)](https://hub.docker.com/r/readystack/loki) [![Docker pulls](https://img.shields.io/docker/pulls/readystack/loki)](https://hub.docker.com/r/readystack/loki)
+[![Docker Hub](https://img.shields.io/badge/Docker%20Hub-readystack%2Floki-2496ED?logo=docker&logoColor=white)](https://hub.docker.com/r/readystack/loki) [![Docker pulls](https://img.shields.io/docker/pulls/readystack/loki)](https://hub.docker.com/r/readystack/loki) [![Grade at release](https://img.shields.io/badge/grade%20at%20release-A%20%2894%25%29-2ea44f)](https://readystack.dev/products/loki) [![Signed: cosign](https://img.shields.io/badge/signed-cosign-2ea44f)](https://readystack.dev/keys/cosign.pub) ![SBOM: SPDX](https://img.shields.io/badge/SBOM-SPDX-2ea44f) ![Provenance: SLSA v1](https://img.shields.io/badge/provenance-SLSA%20v1-2ea44f) ![Offline rebuild: verified](https://img.shields.io/badge/offline%20rebuild-verified-2ea44f)
 
 # Loki: ReadyStack build kit
 
 The offline build kit for the Docker image `readystack/loki:v3.7.11-CE-ubuntu24.04-r4`. It holds what the image is built from (upstream source, base images, toolchain, pinned dependencies) and the documents, so the image can be rebuilt with no network access (`docker build --network=none`).
 
 - Release: [v3.7.11-CE-ubuntu24.04-r4](https://github.com/readystack-dev/loki/releases/tag/v3.7.11-CE-ubuntu24.04-r4)
-- Image: [`docker.io/readystack/loki:v3.7.11-CE-ubuntu24.04-r4`](https://hub.docker.com/r/readystack/loki/tags), manifest digest `sha256:be4201c6b2d9782403823b82e97b167a23876e4e0299e16ea9a1beef13d953cf`
+- Image: [`docker.io/readystack/loki:v3.7.11-CE-ubuntu24.04-r4`](https://hub.docker.com/r/readystack/loki/tags), manifest digest `sha256:5bc8942f3c902da4023aad71b2e73e97acd8bd57d0aaf104097b2659d9a9e8a1`
 - Product page: https://readystack.dev/products/loki
+- Source and build recipe: https://readystack.dev/products/loki/recipe
+- Build trail: https://readystack.dev/products/loki/trail/v3.7.11-CE-ubuntu24.04-r4
 - Defects: this repository's Issues (defects recorded from 25 November 2026 on) and https://readystack.dev/defects.html?product=loki
 
 ## The image
@@ -26,6 +28,18 @@ Loki is a log aggregation system that indexes only a set of labels for each log 
 A typical use: A team runs many services on Kubernetes and needs their logs in one place. An agent ships each pod's logs to Loki with the pod's labels; when an alert fires, an engineer filters by those labels in Grafana and reads the matching logs next to the metrics.
 
 From the upstream project's own description: https://github.com/grafana/loki, https://grafana.com/docs/loki/latest/.
+
+## This release
+
+- Docker Scout policy grade at release: **A** (94%), graded 2026-12-28 with `docker scout policy` (CLI 1.26.0, docker-default configuration).
+  - Docker Scout counts 10 packages with copyleft licences (GPL, LGPL, MPL), all of them operating-system packages (it counts only packages whose licence it can read; the SBOM lists every component).
+- Signed with ReadyStack's release key (fingerprint `04daa92344a52dbc`): https://readystack.dev/keys/cosign.pub.
+- Runs as a non-root user (`loki`).
+- Attestations on the image: an SPDX SBOM and SLSA provenance v1.
+- Rebuilt from this kit with network egress blocked on 2026-12-28; the rebuilt image digest is the published one.
+- Base: Ubuntu 24.04.
+
+The current grade, measured again every day, is on https://readystack.dev/products/loki.
 
 Loki is distributed under its upstream licence (AGPL-3.0-only); the kit contains upstream's source under that licence, and each vendored component under its own.
 
